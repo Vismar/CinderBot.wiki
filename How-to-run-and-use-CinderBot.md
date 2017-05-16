@@ -1,5 +1,5 @@
 # Content
-1. [Getting Started](https://github.com/Vismar/CinderBot/wiki/How-to-run-and-use-CinderBot#gettingstarted)
+1. [Getting Started](https://github.com/Vismar/CinderBot/wiki/How-to-run-and-use-CinderBot#getting-started)
 
 ## Getting Started
 CinderBot is a standalone application and requires registered twitch user to work. So, to run app you need:
